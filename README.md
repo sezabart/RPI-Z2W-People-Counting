@@ -19,13 +19,18 @@ Features would include
     - > Person detection and left/right tracking
     - Blob detection and proper tracking
     - Blob detection and left/right tracking
+    
 [ ] Get Rasperry Pi AI camera
+
 [ ] Choose model
      - YOLOv8n, old reliable
      - YOLO26, new
      - MobileNet, maybe faster?
+     
 [ ] Privacy feature
+
 [ ] Hotspot (via NetworkManager)
+
 [ ] Captive portal
      
 ## Setup
